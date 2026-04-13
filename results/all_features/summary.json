@@ -1,0 +1,15 @@
+{
+  "video": "Sample_Video_HighQuality.mp4",
+  "total_frames": 300,
+  "fps": 24.0,
+  "processing_time_sec": 107.09,
+  "total_detections": 2904,
+  "avg_objects_per_frame": 9.68,
+  "peak_count": 15,
+  "class_totals": {
+    "Car": 2885,
+    "Motorcycle": 19
+  },
+  "total_violations": 750,
+  "total_zone_alerts": 688
+}

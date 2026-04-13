@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Features Analytics — Sample_Video_HighQuality.mp4</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI',sans-serif; background:#0f172a; color:#e2e8f0; padding:20px; }
+.container { max-width:1200px; margin:0 auto; }
+h1 { color:#60a5fa; font-size:2em; margin-bottom:10px; }
+h2 { color:#93c5fd; font-size:1.4em; margin:30px 0 15px; border-bottom:1px solid #334155; padding-bottom:8px; }
+.stats-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:15px; margin:20px 0; }
+.stat-card { background:#1e293b; border-radius:12px; padding:20px; text-align:center; border:1px solid #334155; }
+.stat-value { font-size:2em; font-weight:bold; color:#60a5fa; }
+.stat-label { font-size:0.9em; color:#94a3b8; margin-top:5px; }
+.stat-card.danger .stat-value { color:#f87171; }
+.stat-card.warning .stat-value { color:#fbbf24; }
+.chart-grid { display:grid; grid-template-columns:1fr; gap:20px; }
+.chart-card { background:#1e293b; border-radius:12px; padding:15px; border:1px solid #334155; }
+.chart-card img { width:100%; border-radius:8px; }
+table { width:100%; border-collapse:collapse; margin:15px 0; }
+th,td { padding:10px 15px; text-align:left; border-bottom:1px solid #334155; }
+th { background:#1e293b; color:#60a5fa; font-weight:600; }
+.footer { margin-top:40px; padding-top:20px; border-top:1px solid #334155; color:#64748b; font-size:0.85em; text-align:center; }
+.badge { display:inline-block; padding:3px 10px; border-radius:8px; font-size:0.8em; font-weight:600; }
+.badge-red { background:#7f1d1d; color:#fca5a5; }
+.badge-green { background:#14532d; color:#86efac; }
+.badge-yellow { background:#713f12; color:#fde68a; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🎯 Unified Object Detection — All Features Report</h1>
+<p style="color:#94a3b8">Video: Sample_Video_HighQuality.mp4 | Processed 300 frames in 107.1s</p>
+
+<h2>📊 Overview Statistics</h2>
+<div class="stats-grid">
+<div class="stat-card"><div class="stat-value">300</div><div class="stat-label">Frames Processed</div></div>
+<div class="stat-card"><div class="stat-value">2,904</div><div class="stat-label">Total Detections</div></div>
+<div class="stat-card"><div class="stat-value">9.7</div><div class="stat-label">Avg Objects/Frame</div></div>
+<div class="stat-card"><div class="stat-value">15</div><div class="stat-label">Peak Count</div></div>
+<div class="stat-card danger"><div class="stat-value">750</div><div class="stat-label">Traffic Violations</div></div>
+<div class="stat-card warning"><div class="stat-value">688</div><div class="stat-label">Zone Intrusions</div></div>
+<div class="stat-card"><div class="stat-value">2</div><div class="stat-label">Unique Classes</div></div>
+<div class="stat-card"><div class="stat-value">107.1s</div><div class="stat-label">Processing Time</div></div>
+</div>
+
+<h2>📈 Analytics Charts</h2>
+<div class="chart-grid">
+<div class="chart-card"><img src="count_over_time.png" alt="Count over time"></div>
+<div class="chart-card"><img src="class_distribution.png" alt="Class distribution"></div>
+<div class="chart-card"><img src="density_heatmap.png" alt="Heatmap"></div>
+<div class="chart-card"><img src="violations_over_time.png" alt="Violations"></div>
+</div>
+
+<h2>📋 Class Summary</h2>
+<table><tr><th>Class</th><th>Total Detections</th><th>Percentage</th></tr>
+<tr><td>Car</td><td>2,885</td><td>99.3%</td></tr>
+<tr><td>Motorcycle</td><td>19</td><td>0.7%</td></tr>
+</table>
+<div class="footer">Generated at 2026-04-02 14:50:24 | Unified Object Detection Dashboard</div>
+</div></body></html>
